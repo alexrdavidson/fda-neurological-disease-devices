@@ -1,2 +1,49 @@
-# fad-neurological-disease-devices
-Public database of FDA approved devices to treat neurological disease as of 17th April 2026
+# FDA-authorised AI devices for neurological disease
+
+This repository holds the device-level dataset for the study **"FDA-Cleared Artificial Intelligence Devices in Neurological Disease: Clinical Evidence and Regulatory Pathways"** (Davidson A, Davidson R, Nabawa J, Yuan-Doré JSJ, Fletcher J, Guni A, Hussain A, Gandhewar R, Ashrafian H, Darzi A), currently under review at *BMJ Neurology Open*.
+
+The dataset covers AI/ML-enabled medical devices for neurological disease on the U.S. Food and Drug Administration (FDA) [list of AI-enabled medical devices](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices), accessed 17 April 2026. Each device was characterised from its public FDA 510(k), De Novo or PMA decision summary.
+
+## Contents
+
+| File | Description |
+| --- | --- |
+| [`data/fda-neurological-ai-devices.xlsx`](data/fda-neurological-ai-devices.xlsx) | Device-level dataset (Excel workbook) |
+
+The workbook has four sheets:
+
+| Sheet | Rows | Description |
+| --- | --- | --- |
+| About | – | Overview of the dataset and notes on how it was prepared |
+| Devices | 259 extraction records for 199 devices | Clinical application, DDPP function, clinical pathway stage, AI type, validation type and evidence ratings |
+| Predicates | 255 records for the same 199 devices | Cited predicate, predicate dates, predicate location, predicate divergence and generations traced |
+| Data dictionary | – | Definition of every column and category |
+
+Submission numbers in the workbook link to the device's entry in the FDA database.
+
+## Key definitions
+
+Full definitions are in the *Data dictionary* sheet.
+
+- **DDPP function.** *Descriptive*: analyses or summarises data without making clinical determinations. *Diagnostic*: identifies or classifies a disease or condition. *Predictive*: stratifies risk or anticipates future clinical events. *Prescriptive*: recommends, alters or executes a clinical action.
+- **Clinical pathway stage.** Screening, Diagnostic, Medical treatment or Follow-up, according to where the device is used in patient care.
+- **Study-design quality** (High / Medium / Low). Rated from the FDA summary using prespecified criteria informed by Newcastle-Ottawa Scale concepts: multicentre validation, an appropriate reference standard, clear participant selection and clinically relevant performance. No composite NOS score was used.
+- **Reporting completeness** (High / Medium / Low). How fully the FDA summary describes the study population or test dataset, design, reference standard, analysis and results.
+- **Predicate divergence** (High / Medium / Low). How far a 510(k) device differs from its cited predicate across intended use, anatomy, pathology, imaging modality, level of automation and core technology. This is the study team's assessment. It is not an FDA risk designation and does not imply that a device is unsafe.
+- **Predicate location.** Whether the predicate is another device in this dataset, on the FDA AI list but outside this dataset, or not on the FDA AI list.
+
+## Notes on the data
+
+- **Scope.** The dataset includes only devices that the study team judged to be specific tools for neurological disease.
+- **Double extraction.** 56 devices were extracted independently by two or more members of the study team. Each extraction is a separate row, numbered in the *Extraction no.* column, and extractions of the same device may differ. *Extractions of this device* gives the number of extractions per device.
+- **De-identification.** Reviewer names, screening votes, internal comments and working sheets used to draw figures have been removed.
+- **Harmonisation.** Capitalisation, imaging modality names and predicate location labels have been made consistent. Ratings have not been changed. Text that was not a submission number has been removed from the predicate submission number column.
+- **Dates.** Device decision dates are taken from the FDA AI-enabled device list. Predicate decision dates were checked against the FDA AI list or the FDA 510(k) database where possible, and the *Predicate date check* column shows which ones are verified. *Days between decisions* is calculated from verified dates and is otherwise shown as recorded.
+
+## Citation
+
+Please cite the associated article once it is published. Citation details will be added here.
+
+## Licence
+
+A licence for this dataset will be added. Until then, please contact the authors before reusing the data.
