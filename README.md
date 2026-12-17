@@ -46,4 +46,6 @@ Please cite the associated article once it is published. Citation details will b
 
 ## Licence
 
-A licence for this dataset will be added. Until then, please contact the authors before reusing the data.
+The dataset is licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); the full text is in [`LICENSE`](LICENSE). You may share and adapt the data for any purpose, provided you give appropriate credit by citing the associated article and this repository.
+
+The underlying FDA records are U.S. government works in the public domain. The licence covers the study team's classifications, ratings and compilation.
