@@ -40,7 +40,7 @@ matrix_plot <- ggplot(matrix_data, aes(x = reporting, y = design, fill = frequen
   scale_fill_gradient(name = "Devices", low = "#dbe9f6", high = "#2b7bba") +
   scale_y_discrete(limits = rev(levels_q)) +
   scale_x_discrete(limits = levels_q) +
-  labs(x = "Reporting completeness", y = "Study-design quality") +
+  labs(x = "Quality of information", y = "Quality of trial") +
   coord_fixed() +
   theme_minimal(base_family = "Arial") +
   theme(
